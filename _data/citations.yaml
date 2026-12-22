@@ -1,218 +1,2018 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
-- id: doi:10.1093/molbev/msag265
-  title: pendingpublications
-  authors: []
-  publisher: ''
-  date: ''
-  link: https://doi.org/hcpr59
-  orcid: 0000-0002-4655-3773
+- id: doi:10.1002/jmv.71155
+  title: Use of Dried Blood Spots for Identifying Hepatitis E Infections in an Outbreak
+    Setting
+  authors:
+  - Catia Alvarez
+  - Robin Nesbitt
+  - Kinya Vincent Asilaza
+  - "Pascale Sattonnet\u2010Roche"
+  - Joseph Wamala
+  - Shimul Das
+  - Melat Haile
+  - Monica Rull
+  - Etienne Gignoux
+  - Manuel Albela
+  - John Rumunu
+  - Isabella Eckerle
+  - Iza Ciglenecki
+  - Andrew S. Azman
+  - Benjamin Meyer
+  publisher: Journal of Medical Virology
+  date: '2026-09-01'
+  link: https://doi.org/hczp8z
+  orcid: 0000-0003-0601-3550
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1016/j.patter.2026.101514
-  title: Scalable data harmonization for single-cell image-based profiling with CytoTable
+- id: doi:10.1038/s41467-025-68137-x
+  title: Adjuvanted influenza vaccination increases pre-existing H5N1 cross-reactive
+    antibodies
   authors:
-  - Dave Bunten
-  - Jenna Tomkinson
-  - Erik Serrano
-  - Michael J. Lippincott
-  - Kenneth I. Brewer
-  - Vince Rubinetti
-  - Faisal Alquaddoomi
-  - Gregory P. Way
-  publisher: Patterns
-  date: '2026-05-01'
-  link: https://doi.org/hbvg3p
-  orcid: 0000-0002-4655-3773
+  - Mariana Alcocer Bonifaz
+  - Disha Bhavsar
+  - Claire-Anne Siegrist
+  - Arnaud Didierlaurent
+  - Benjamin Meyer
+  publisher: Nature Communications
+  date: '2026-01-07'
+  link: https://doi.org/hbn5xg
+  orcid: 0000-0003-0601-3550
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1101/2025.06.19.660613
-  title: Scalable data harmonization for single-cell image-based profiling with CytoTable
+- id: doi:10.1186/s13063-025-09248-0
+  title: 'Antiviral treatment in adult patients hospitalized for influenza: study
+    protocol for a multi-center, randomized, placebo-controlled trial on the efficacy
+    of baloxavir marboxil to reduce time to clinical improvement and the risk for
+    severe complications (the INFLUENT trial)'
   authors:
-  - Dave Bunten
-  - Jenna Tomkinson
-  - Erik Serrano
-  - Michael J. Lippincott
-  - Kenneth I. Brewer
-  - Vince Rubinetti
-  - Faisal Alquaddoomi
-  - Gregory P. Way
-  publisher: openRxiv
-  date: '2025-06-25'
-  link: https://doi.org/g9rfr3
-  orcid: 0000-0002-4655-3773
+  - Krisztina Hosszu-Fellous
+  - Antoine Poncet
+  - Ana Rita Goncalves Cabecinhas
+  - Manuel Schibler
+  - Benjamin Meyer
+  - Virginie Prendki
+  - Angela Huttner
+  - Sebastian Carballo
+  - Mathias Pouillon
+  - Ksenija Slankamenac
+  - Pierre-Alexandre Bart
+  - Enos Bernasconi
+  - Oriol Manuel
+  - Matteo Mombelli
+  - Nicolas J. Mueller
+  - Laurent Kaiser
+  - Pauline Vetter
+  publisher: Trials
+  date: '2025-11-24'
+  link: https://doi.org/hczp82
+  orcid: 0000-0003-0601-3550
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1093/nar/gkad1082
-  title: "The Monarch Initiative in 2024: an analytic platform integrating phenotypes,\
-    \ genes\_and diseases across species"
+- id: doi:10.1073/pnas.2412850122
+  title: "Self-assembled proteomimetic (SAP) with antibody-like binding from short\
+    \ PNA\u2013peptide conjugates"
   authors:
-  - Tim E Putman
-  - Kevin Schaper
-  - Nicolas Matentzoglu
-  - "Vincent\_P Rubinetti"
-  - "Faisal\_S Alquaddoomi"
-  - Corey Cox
-  - J Harry Caufield
-  - Glass Elsarboukh
-  - Sarah Gehrke
-  - Harshad Hegde
-  - "Justin\_T Reese"
-  - Ian Braun
-  - "Richard\_M Bruskiewich"
-  - Luca Cappelletti
-  - Seth Carbon
-  - "Anita\_R Caron"
-  - "Lauren\_E Chan"
-  - "Christopher\_G Chute"
-  - "Katherina\_G Cortes"
-  - "Vin\xEDcius De\_Souza"
-  - Tommaso Fontana
-  - "Nomi\_L Harris"
-  - "Emily\_L Hartley"
-  - Eric Hurwitz
-  - "Julius\_O B Jacobsen"
-  - Madan Krishnamurthy
-  - "Bryan\_J Laraway"
-  - "James\_A McLaughlin"
-  - "Julie\_A McMurry"
-  - "Sierra\_A T Moxon"
-  - "Kathleen\_R Mullen"
-  - "Shawn\_T O\u2019Neil"
-  - "Kent\_A Shefchek"
-  - Ray Stefancsik
-  - Sabrina Toro
-  - "Nicole\_A Vasilevsky"
-  - "Ramona\_L Walls"
-  - "Patricia\_L Whetzel"
-  - David Osumi-Sutherland
-  - Damian Smedley
-  - "Peter\_N Robinson"
-  - "Christopher\_J Mungall"
-  - "Melissa\_A Haendel"
-  - "Monica\_C Munoz-Torres"
-  publisher: Nucleic Acids Research
-  date: '2023-11-24'
-  link: https://doi.org/gs6kmr
-  orcid: 0000-0002-4655-3773
+  - Benjamin Brennecke
+  - Beatrice Civili
+  - Pramod M. Sabale
+  - Sofia Barluenga
+  - Benjamin Meyer
+  - Nicolas Winssinger
+  publisher: Proceedings of the National Academy of Sciences
+  date: '2025-02-14'
+  link: https://doi.org/hczp83
+  orcid: 0000-0003-0601-3550
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1101/2023.10.11.560955
-  title: Integration of 168,000 samples reveals global patterns of the human gut microbiome
+- id: doi:10.1126/scitranslmed.adl1722
+  title: Comparative analysis of SARS-CoV-2 neutralization titers reveals consistency
+    between human and animal model serum and across assays
   authors:
-  - Richard J. Abdill
-  - Samantha P. Graham
-  - Vincent Rubinetti
-  - Frank W. Albert
-  - Casey S. Greene
-  - Sean Davis
-  - Ran Blekhman
-  publisher: openRxiv
-  date: '2023-10-11'
-  link: https://doi.org/gsvf5z
-  orcid: 0000-0002-4655-3773
+  - "Barbara M\xFChlemann"
+  - Samuel H. Wilks
+  - Lauren Baracco
+  - Meriem Bekliz
+  - "Juan Manuel Carre\xF1o"
+  - Victor M. Corman
+  - Meredith E. Davis-Gardner
+  - Wanwisa Dejnirattisai
+  - Michael S. Diamond
+  - Daniel C. Douek
+  - Christian Drosten
+  - Isabella Eckerle
+  - Venkata-Viswanadh Edara
+  - Madison Ellis
+  - Ron A. M. Fouchier
+  - Matthew Frieman
+  - Sucheta Godbole
+  - Bart Haagmans
+  - Peter J. Halfmann
+  - Amy R. Henry
+  - Terry C. Jones
+  - Leah C. Katzelnick
+  - Yoshihiro Kawaoka
+  - Janine Kimpel
+  - Florian Krammer
+  - Lilin Lai
+  - Chang Liu
+  - Sabrina Lusvarghi
+  - Benjamin Meyer
+  - Juthathip Mongkolsapaya
+  - David C. Montefiori
+  - Anna Mykytyn
+  - Antonia Netzl
+  - Simon Pollett
+  - "Annika R\xF6ssler"
+  - Gavin R. Screaton
+  - Xiaoying Shen
+  - Alex Sigal
+  - Viviana Simon
+  - Rahul Subramanian
+  - Piyada Supasa
+  - Mehul S. Suthar
+  - "Sina T\xFCreli"
+  - Wei Wang
+  - Carol D. Weiss
+  - Derek J. Smith
+  publisher: Science Translational Medicine
+  date: '2024-05-15'
+  link: https://doi.org/hczp84
+  orcid: 0000-0003-0601-3550
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1093/nar/gkad289
-  title: 'MyGeneset.info: an interactive and programmatic platform for community-curated
-    and user-created collections of genes'
+- id: doi:10.1097/inf.0000000000004261
+  title: 'One-year Longitudinal Study of Antibody Profiles in Children: MIS-C Versus
+    Children With Uncomplicated COVID-19'
   authors:
-  - Ricardo Avila
-  - Vincent Rubinetti
-  - Xinghua Zhou
-  - Dongbo Hu
-  - Zhongchao Qian
-  - Marco Alvarado Cano
-  - Everaldo Rodolpho
-  - Ginger Tsueng
-  - Casey Greene
-  - Chunlei Wu
-  publisher: Nucleic Acids Research
-  date: '2023-04-18'
-  link: https://doi.org/gr5hb5
-  orcid: 0000-0002-4655-3773
+  - Meriem Bekliz
+  - "Ana\xEFs Thiriard"
+  - Silvia Stringhini
+  - Arnaud Marchant
+  - Arnaud M. Didierlaurent
+  - Benjamin Meyer
+  - Geraldine Blanchard-Rohner
+  publisher: Pediatric Infectious Disease Journal
+  date: '2024-02-02'
+  link: https://doi.org/hczp85
+  orcid: 0000-0003-0601-3550
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1101/2023.01.05.522941
-  title: Hetnet connectivity search provides rapid insights into how two biomedical
-    entities are related
+- id: doi:10.24450/journals/abrep.2023.e1316
+  title: AH971 and AV865 antibodies label the SARS-CoV-2 nucleocapsid protein in focus-forming
+    assay
   authors:
-  - Daniel S. Himmelstein
-  - Michael Zietz
-  - Vincent Rubinetti
-  - Kyle Kloster
-  - Benjamin J. Heil
-  - Faisal Alquaddoomi
-  - Dongbo Hu
-  - David N. Nicholson
-  - Yun Hao
-  - Blair D. Sullivan
-  - Michael W. Nagle
-  - Casey S. Greene
-  publisher: openRxiv
-  date: '2023-01-07'
-  link: https://doi.org/grmcb9
-  orcid: 0000-0002-4655-3773
+  - Olha Puhach
+  - Kenneth Adea
+  - Benjamin Meyer
+  - Isabella Eckerle
+  publisher: Antibody Reports
+  date: '2024-01-12'
+  link: https://doi.org/hczp86
+  orcid: 0000-0003-0601-3550
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1093/gigascience/giad047
-  title: Hetnet connectivity search provides rapid insights into how biomedical entities
-    are related
+- id: doi:10.1016/j.ebiom.2023.104893
+  title: SARS-CoV-2 convalescence and hybrid immunity elicits mucosal immune responses
   authors:
-  - Daniel S Himmelstein
-  - Michael Zietz
-  - Vincent Rubinetti
-  - Kyle Kloster
-  - Benjamin J Heil
-  - Faisal Alquaddoomi
-  - Dongbo Hu
-  - David N Nicholson
-  - Yun Hao
-  - Blair D Sullivan
-  - Michael W Nagle
-  - Casey S Greene
-  publisher: GigaScience
-  date: '2022-12-28'
-  link: https://doi.org/gsd85n
-  orcid: 0000-0002-4655-3773
+  - Olha Puhach
+  - Mathilde Bellon
+  - Kenneth Adea
+  - Meriem Bekliz
+  - Krisztina Hosszu-Fellous
+  - Pascale Sattonnet
+  - Nicolas Hulo
+  - Laurent Kaiser
+  - Isabella Eckerle
+  - Benjamin Meyer
+  publisher: eBioMedicine
+  date: '2023-12-01'
+  link: https://doi.org/hczp87
+  orcid: 0000-0003-0601-3550
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1101/2022.02.18.461833
-  title: 'MolEvolvR: A web-app for characterizing proteins using molecular evolution
-    and phylogeny'
+- id: doi:10.1371/journal.pone.0283149
+  title: Clinical sensitivity and specificity of a high-throughput microfluidic nano-immunoassay
+    combined with capillary blood microsampling for the identification of anti-SARS-CoV-2
+    Spike IgG serostatus
   authors:
-  - Faisal S Alquaddoomi
-  - Joseph T Burke
-  - Lo Sosinski
-  - David A Mayer
-  - Evan P Brenner
-  - Samuel Z Chen
-  - Jacob D Krol
-  - Ethan P Wolfe
-  - Vincent P Rubinetti
-  - Shaddai Amolitos
-  - Kellen M Reason
-  - John B Johnston
-  - Janani Ravi
-  publisher: openRxiv
-  date: '2022-02-22'
-  link: https://doi.org/gstx7j
-  orcid: 0000-0002-4655-3773
+  - "Gr\xE9goire Michielin"
+  - Fatemeh Arefi
+  - Olha Puhach
+  - Mathilde Bellon
+  - Pascale Sattonnet-Roche
+  - "Arnaud G. L\u2019Huillier"
+  - Isabella Eckerle
+  - Benjamin Meyer
+  - Sebastian J. Maerkl
+  publisher: PLOS ONE
+  date: '2023-03-23'
+  link: https://doi.org/hczp88
+  orcid: 0000-0003-0601-3550
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1186/s13059-020-02021-3
-  title: Compressing gene expression data using multiple latent space dimensionalities
-    learns complementary biological representations
+- id: doi:10.3389/fimmu.2023.1107156
+  title: Antibody response in children with multisystem inflammatory syndrome related
+    to COVID-19 (MIS-C) compared to children with uncomplicated COVID-19
   authors:
-  - Gregory P. Way
-  - Michael Zietz
-  - Vincent Rubinetti
-  - Daniel S. Himmelstein
-  - Casey S. Greene
-  publisher: Genome Biology
-  date: '2020-05-11'
-  link: https://doi.org/gg2mjh
-  orcid: 0000-0002-4655-3773
+  - "Ana\xEFs Thiriard"
+  - Benjamin Meyer
+  - Christiane S. Eberhardt
+  - Natasha Loevy
+  - Serge Grazioli
+  - Wafae Adouan
+  - Paola Fontannaz
+  - Fabienne Marechal
+  - "Arnaud G. L\u2019Huillier"
+  - Claire-Anne Siegrist
+  - "Daphn\xE9e Georges"
+  - Antonella Putignano
+  - Arnaud Marchant
+  - Arnaud M. Didierlaurent
+  - Geraldine Blanchard-Rohner
+  publisher: Frontiers in Immunology
+  date: '2023-03-15'
+  link: https://doi.org/hczp89
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/s41467-023-35979-2
+  title: Influence of circadian clocks on adaptive immunity and vaccination responses
+  authors:
+  - Louise Madeleine Ince
+  - Coline Barnoud
+  - Lydia Kay Lutes
+  - Robert Pick
+  - Chen Wang
+  - Flore Sinturel
+  - Chien-Sin Chen
+  - Alba de Juan
+  - Jasmin Weber
+  - Stephan J. Holtkamp
+  - Sophia Martina Hergenhan
+  - Jennifer Geddes-McAlister
+  - Stefan Ebner
+  - Paola Fontannaz
+  - Benjamin Meyer
+  - Maria Vono
+  - "St\xE9phane Jemelin"
+  - Charna Dibner
+  - Claire-Anne Siegrist
+  - Felix Meissner
+  - Frederik Graw
+  - Christoph Scheiermann
+  publisher: Nature Communications
+  date: '2023-01-30'
+  link: https://doi.org/gvpd5w
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/s41579-022-00822-w
+  title: SARS-CoV-2 viral load and shedding kinetics
+  authors:
+  - Olha Puhach
+  - Benjamin Meyer
+  - Isabella Eckerle
+  publisher: Nature Reviews Microbiology
+  date: '2022-12-02'
+  link: https://doi.org/g8p5rv
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/s41467-022-31556-1
+  title: Neutralization capacity of antibodies elicited through homologous or heterologous
+    infection or vaccination against SARS-CoV-2 VOCs
+  authors:
+  - Meriem Bekliz
+  - Kenneth Adea
+  - Pauline Vetter
+  - Christiane S. Eberhardt
+  - Krisztina Hosszu-Fellous
+  - Diem-Lan Vu
+  - Olha Puhach
+  - Manel Essaidi-Laziosi
+  - Sophie Waldvogel-Abramowski
+  - Caroline Stephan
+  - "Arnaud G. L\u2019Huillier"
+  - Claire-Anne Siegrist
+  - Arnaud M. Didierlaurent
+  - Laurent Kaiser
+  - Benjamin Meyer
+  - Isabella Eckerle
+  publisher: Nature Communications
+  date: '2022-07-04'
+  link: https://doi.org/gqf9pm
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.epidem.2022.100572
+  title: Applying mixture model methods to SARS-CoV-2 serosurvey data from Geneva
+  authors:
+  - Judith A. Bouman
+  - Sarah Kadelka
+  - Silvia Stringhini
+  - Francesco Pennacchio
+  - Benjamin Meyer
+  - Sabine Yerly
+  - Laurent Kaiser
+  - Idris Guessous
+  - Andrew S. Azman
+  - Sebastian Bonhoeffer
+  - Roland R. Regoes
+  publisher: Epidemics
+  date: '2022-06-01'
+  link: https://doi.org/hczp9b
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/s41591-022-01816-0
+  title: Infectious viral load in unvaccinated and vaccinated individuals infected
+    with ancestral, Delta or Omicron SARS-CoV-2
+  authors:
+  - Olha Puhach
+  - Kenneth Adea
+  - Nicolas Hulo
+  - Pascale Sattonnet
+  - Camille Genecand
+  - Anne Iten
+  - "Fr\xE9d\xE9rique Jacqu\xE9rioz"
+  - Laurent Kaiser
+  - Pauline Vetter
+  - Isabella Eckerle
+  - Benjamin Meyer
+  publisher: Nature Medicine
+  date: '2022-04-08'
+  link: https://doi.org/g9wvjg
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1111/eci.13818
+  title: "Autoantibodies against apolipoprotein A\u20101 after COVID\u201019 predict\
+    \ symptoms persistence"
+  authors:
+  - "Arnaud G. L\u2019Huillier"
+  - Sabrina Pagano
+  - Stephanie Baggio
+  - Benjamin Meyer
+  - Diego O. Andrey
+  - Mayssam Nehme
+  - Idris Guessous
+  - Christiane S. Eberhardt
+  - Angela Huttner
+  - "Klara M. Posfay\u2010Barbe"
+  - Sabine Yerly
+  - "Claire\u2010Anne Siegrist"
+  - Laurent Kaiser
+  - Nicolas Vuilleumier
+  publisher: European Journal of Clinical Investigation
+  date: '2022-06-02'
+  link: https://doi.org/g7fnsj
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:https://doi.org/10.3389/fimmu.2022.841009
+  title: "Fitness of B-Cell Responses to SARS-CoV-2 WT and Variants Up to One Year\
+    \ After Mild COVID-19 \u2013 A Comprehensive Analysis"
+  authors:
+  - Benjamin Meyer
+  - Paola Andrea Martinez-Murillo
+  - Barbara Lemaitre
+  - "G\xE9raldine Blanchard-Rohner"
+  - Arnaud M. Didierlaurent
+  - Paola Fontannaz
+  - "Chlo\xE9 Eugercios\_Manzanas"
+  - Paul-Henri Lambert
+  - Natasha Loevy
+  - Laurent Kaiser
+  - Julie Sartoretti
+  - Chantal Tougne
+  - Jean Villard
+  - Angela Huttner
+  - Claire-Anne Siegrist
+  - Christiane S. Eberhardt
+  publisher: Frontiers in Immunology
+  date: '2022-01-01'
+  link: https://doi.org/hczp9c
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/s41586-021-04342-0
+  title: Enhanced fitness of SARS-CoV-2 variant of concern Alpha but not Beta
+  authors:
+  - Lorenz Ulrich
+  - Nico Joel Halwe
+  - Adriano Taddeo
+  - Nadine Ebert
+  - "Jacob Sch\xF6n"
+  - Christelle Devisme
+  - "Bettina Salome Tr\xFCeb"
+  - Bernd Hoffmann
+  - Manon Wider
+  - Xiaoyu Fan
+  - Meriem Bekliz
+  - Manel Essaidi-Laziosi
+  - Marie Luisa Schmidt
+  - Daniela Niemeyer
+  - Victor Max Corman
+  - Anna Kraft
+  - "Aur\xE9lie Godel"
+  - Laura Laloli
+  - Jenna N. Kelly
+  - Brenda M. Calderon
+  - Angele Breithaupt
+  - Claudia Wylezich
+  - "In\xEAs Berenguer\_Veiga"
+  - Mitra Gultom
+  - Sarah Osman
+  - Bin Zhou
+  - Kenneth Adea
+  - Benjamin Meyer
+  - Christiane S. Eberhardt
+  - Lisa Thomann
+  - Monika Gsell
+  - Fabien Labroussaa
+  - "J\xF6rg Jores"
+  - Artur Summerfield
+  - Christian Drosten
+  - Isabella Anne Eckerle
+  - David E. Wentworth
+  - Ronald Dijkman
+  - Donata Hoffmann
+  - Volker Thiel
+  - Martin Beer
+  - Charaf Benarafa
+  publisher: Nature
+  date: '2021-12-22'
+  link: https://doi.org/gnvn85
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.eclinm.2021.101188
+  title: 'Post-exposure Lopinavir-Ritonavir Prophylaxis versus Surveillance for Individuals
+    Exposed to SARS-CoV-2: The COPEP Pragmatic Open-Label, Cluster Randomized Trial'
+  authors:
+  - Niklaus D Labhardt
+  - Mikaela Smit
+  - Ianis Petignat
+  - Thomas Perneger
+  - Annalisa Marinosci
+  - Pilar Ustero
+  - Maria Pia Diniz Ribeiro
+  - Silvio Ragozzino
+  - Giovanni Jacopo Nicoletti
+  - "Pietro Benedetto Far\xE9"
+  - Diego O Andrey
+  - Frederique Jacquerioz
+  - Dan Lebowitz
+  - Thomas Agoritsas
+  - Benjamin Meyer
+  - "Herv\xE9 Spechbach"
+  - Julien Salamun
+  - Idris Guessous
+  - "Fran\xE7ois Chappuis"
+  - Laurent Kaiser
+  - Laurent Arthur Decosterd
+  - Beatriz Grinsztejn
+  - Enos Bernasconi
+  - Sandra Wagner Cardoso
+  - Alexandra Calmy
+  - for the COPEP Study Team
+  publisher: eClinicalMedicine
+  date: '2021-12-01'
+  link: https://doi.org/grs64s
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1186/s42522-021-00043-w
+  title: Sero-molecular epidemiology of hepatitis E virus in pigs and human contacts
+    in Ghana
+  authors:
+  - Richmond Yeboah
+  - Augustina Angelina Sylverken
+  - Michael Owusu
+  - Philip El-Duah
+  - Vitus Burimuah
+  - Yaw Frimpong
+  - Jones Lamptey
+  - Isabella Eckerle
+  - Benjamin Meyer
+  - Christopher Antwi
+  - Olivia Agbenyaga
+  - Raphael Folitse
+  - Benjamin Emikpe
+  - Samuel Kingsley Oppong
+  - Yaw Adu-Sarkodie
+  - Christian Drosten
+  publisher: One Health Outlook
+  date: '2021-06-22'
+  link: https://doi.org/hczp9d
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1007/s10875-021-01134-z
+  title: Longitudinal Analysis of Inflammatory Response to SARS-CoV-2 in the Upper
+    Respiratory Tract Reveals an Association with Viral Load, Independent of Symptoms
+  authors:
+  - Diem-Lan Vu
+  - Paola Martinez-Murillo
+  - Fiona Pigny
+  - Maria Vono
+  - Benjamin Meyer
+  - Christiane S. Eberhardt
+  - Sylvain Lemeille
+  - Elodie Von Dach
+  - "G\xE9raldine Blanchard-Rohner"
+  - Isabella Eckerle
+  - Angela Huttner
+  - Claire-Anne Siegrist
+  - Laurent Kaiser
+  - Arnaud M. Didierlaurent
+  publisher: Journal of Clinical Immunology
+  date: '2021-09-28'
+  link: https://doi.org/gmx2d4
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.cmi.2021.06.040
+  title: 'Persistence of anti-SARS-CoV-2 antibodies: immunoassay heterogeneity and
+    implications for serosurveillance'
+  authors:
+  - Javier Perez-Saez
+  - "Mar\xEDa-Eugenia Zaballa"
+  - Sabine Yerly
+  - Diego O. Andrey
+  - Benjamin Meyer
+  - Isabella Eckerle
+  - "Jean-Fran\xE7ois Balavoine"
+  - "Fran\xE7ois Chappuis"
+  - Didier Pittet
+  - Didier Trono
+  - Omar Kherad
+  - Nicolas Vuilleumier
+  - Laurent Kaiser
+  - Idris Guessous
+  - Silvia Stringhini
+  - Andrew S. Azman
+  publisher: Clinical Microbiology and Infection
+  date: '2021-11-01'
+  link: https://doi.org/hczp9f
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.celrep.2021.109773
+  title: Robust innate responses to SARS-CoV-2 in children resolve faster than in
+    adults without compromising adaptive immunity
+  authors:
+  - Maria Vono
+  - Angela Huttner
+  - Sylvain Lemeille
+  - Paola Martinez-Murillo
+  - Benjamin Meyer
+  - Stephanie Baggio
+  - Shilpee Sharma
+  - Anais Thiriard
+  - Arnaud Marchant
+  - Gert-Jan Godeke
+  - Chantal Reusken
+  - Catia Alvarez
+  - Francisco Perez-Rodriguez
+  - Isabella Eckerle
+  - Laurent Kaiser
+  - Natasha Loevy
+  - Christiane S. Eberhardt
+  - Geraldine Blanchard-Rohner
+  - Claire-Anne Siegrist
+  - Arnaud M. Didierlaurent
+  publisher: Cell Reports
+  date: '2021-10-01'
+  link: https://doi.org/hczp9g
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/s41467-021-23796-4
+  title: Large variation in anti-SARS-CoV-2 antibody prevalence among essential workers
+    in Geneva, Switzerland
+  authors:
+  - Silvia Stringhini
+  - "Mar\xEDa-Eugenia Zaballa"
+  - Nick Pullen
+  - Carlos de Mestral
+  - Javier Perez-Saez
+  - Roxane Dumont
+  - Attilio Picazio
+  - Francesco Pennacchio
+  - Yaron Dibner
+  - Sabine Yerly
+  - Helene Baysson
+  - Nicolas Vuilleumier
+  - "Jean-Fran\xE7ois Balavoine"
+  - Delphine Bachmann
+  - Didier Trono
+  - Didier Pittet
+  - "Fran\xE7ois Chappuis"
+  - Omar Kherad
+  - Laurent Kaiser
+  - Andrew S. Azman
+  - Victoria Alber
+  - Isabelle Arm-Vernez
+  - Delphine Bachmann
+  - Donatien Bachmann
+  - "St\xE9phanie Baggio"
+  - Gil Barbosa Monteiro
+  - "H\xE9l\xE8ne Baysson"
+  - Patrick Bleich
+  - Isabelle Boissel
+  - Prune Collombet
+  - Delphine Courvoisier
+  - Philippine Couson
+  - Alioucha Davidovic
+  - Clement Deiri
+  - Divina Del Rio
+  - Carlos de Mestral
+  - David De Ridder
+  - "Paola D\u2019ippolito"
+  - "Jos\xE9phine Duc"
+  - Isabella Eckerle
+  - Nacira El Merjani
+  - Gwennaelle Ferniot
+  - Antonie Flahault
+  - Natalie Francioli
+  - Marion Frangville
+  - Carine Garande
+  - "Laurent G\xE9taz"
+  - Pamela Giraldo
+  - Fanny Golaz
+  - "Julie Gu\xE9rin"
+  - Ludivine Haboury
+  - "S\xE9verine Harnal"
+  - Victoria Javet
+  - Laurent Kaiser
+  - "Am\xE9lie Laboulais"
+  - "Ga\xEBlle Lamour"
+  - Xavier Lefebvre
+  - Pierre Lescuyer
+  - Andrea Jutta Loizeau
+  - Fanny-Blanche Lombard
+  - Elsa Lorthe
+  - Chantal Martinez
+  - Kourosh Massiha
+  - Ludovic Metral-Boffod
+  - Benjamin Meyer
+  - Khaled Mostaguir
+  - Mayssam Nehme
+  - "Natacha No\xEBl"
+  - Nicolas Oederlin
+  - Dusan Petrovic
+  - Giovanni Piumatti
+  - Jane Portier
+  - "G\xE9raldine Poulain"
+  - Caroline Pugin
+  - Barinjaka Rakotomiaramanana
+  - Zo Francia Randrianandrasana
+  - Aude Richard
+  - Viviane Richard
+  - Sabina Rodriguez-Velazquez
+  - Lilas Salzmann-Bellard
+  - Leonard Thorens
+  - Simon Torroni
+  - David Vidonne
+  - Guillemette Violot
+  - "Zo\xE9 Waldmann"
+  - Manon Will
+  - Ania Wisniak
+  - Idris Guessous
+  publisher: Nature Communications
+  date: '2021-06-08'
+  link: https://doi.org/gkgqdb
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1073/pnas.2025289118
+  title: "A high-throughput microfluidic nanoimmunoassay for detecting anti\u2013\
+    SARS-CoV-2 antibodies in serum or ultralow-volume blood samples"
+  authors:
+  - Zoe Swank
+  - "Gr\xE9goire Michielin"
+  - Hon Ming Yip
+  - Patrick Cohen
+  - Diego O. Andrey
+  - Nicolas Vuilleumier
+  - Laurent Kaiser
+  - Isabella Eckerle
+  - Benjamin Meyer
+  - Sebastian J. Maerkl
+  publisher: Proceedings of the National Academy of Sciences
+  date: '2021-04-16'
+  link: https://doi.org/g9pqs3
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.cmi.2021.01.005
+  title: "Antibody persistence in the first 6\_months following SARS-CoV-2 infection\
+    \ among hospital workers: a prospective longitudinal study"
+  authors:
+  - Arnaud G. L'Huillier
+  - Benjamin Meyer
+  - Diego O. Andrey
+  - Isabelle Arm-Vernez
+  - Stephanie Baggio
+  - Arnaud Didierlaurent
+  - Christiane S. Eberhardt
+  - Isabella Eckerle
+  - Carole Grasset-Salomon
+  - Angela Huttner
+  - Klara M. Posfay-Barbe
+  - Irene Sabater Royo
+  - Jacques A. Pralong
+  - Nicolas Vuilleumier
+  - Sabine Yerly
+  - Claire-Anne Siegrist
+  - Laurent Kaiser
+  publisher: Clinical Microbiology and Infection
+  date: '2021-05-01'
+  link: https://doi.org/gmfkk4
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.cmi.2021.02.010
+  title: Clinical, virologic and immunologic features of a mild case of SARS-CoV-2
+    reinfection
+  authors:
+  - Pauline Vetter
+  - Samuel Cordey
+  - Manuel Schibler
+  - Laure Vieux
+  - Lena Despres
+  - Florian Laubscher
+  - Diego O. Andrey
+  - Romain Martischang
+  - Stephan Harbarth
+  - "Cl\xE9mence Cuvelier"
+  - Meriem Bekliz
+  - Isabella Eckerle
+  - Claire-Anne Siegrist
+  - Arnaud M. Didierlaurent
+  - Christiane S. Eberhardt
+  - Benjamin Meyer
+  - Laurent Kaiser
+  publisher: Clinical Microbiology and Infection
+  date: '2021-05-01'
+  link: https://doi.org/hczp9h
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/S1473-3099(21)00054-2
+  title: Seroprevalence of anti-SARS-CoV-2 antibodies after the second pandemic peak
+  authors:
+  - Silvia Stringhini
+  - "Mar\xEDa-Eugenia Zaballa"
+  - Javier Perez-Saez
+  - Nick Pullen
+  - Carlos de Mestral
+  - Attilio Picazio
+  - Francesco Pennacchio
+  - Ania Wisniak
+  - Aude Richard
+  - Helene Baysson
+  - Andrea Loizeau
+  - "Jean-Fran\xE7ois Balavoine"
+  - Didier Trono
+  - Didier Pittet
+  - Klara Posfay-Barbe
+  - Antoine Flahault
+  - "Fran\xE7ois Chappuis"
+  - Omar Kherad
+  - Nicolas Vuilleumier
+  - Laurent Kaiser
+  - Andrew S Azman
+  - Idris Guessous
+  publisher: The Lancet Infectious Diseases
+  date: '2021-05-01'
+  link: https://doi.org/gh5z32
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.lanepe.2021.100115
+  title: "Waning antibodies to SARS-CoV-2 \u2013 Don't panic"
+  authors:
+  - Benjamin Meyer
+  publisher: The Lancet Regional Health - Europe
+  date: '2021-05-01'
+  link: https://doi.org/hczp9j
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/S1473-3099(20)30584-3
+  title: Serology-informed estimates of SARS-CoV-2 infection fatality risk in Geneva,
+    Switzerland
+  authors:
+  - Javier Perez-Saez
+  - Stephen A Lauer
+  - Laurent Kaiser
+  - Simon Regard
+  - Elisabeth Delaporte
+  - Idris Guessous
+  - Silvia Stringhini
+  - Andrew S Azman
+  - Davidovic Alioucha
+  - Isabelle Arm-Vernez
+  - Sultan Bahta
+  - Jonathan Barbolini
+  - "H\xE9l\xE8ne Baysson"
+  - Rebecca Butzberger
+  - Sophie Cattani
+  - "Fran\xE7ois Chappuis"
+  - Alison Chiovini
+  - Prune Collombet
+  - Delphine Courvoisier
+  - David De Ridder
+  - "Eug\xE9nie De Weck"
+  - Paola D'ippolito
+  - Antoine Daeniker
+  - Odile Desvachez
+  - Yaron Dibner
+  - "C\xE9line Dubas"
+  - "Jos\xE9phine Duc"
+  - Isabella Eckerle
+  - "C\xE9line Eelbode"
+  - Nacira El Merjani
+  - Benjamin Emery
+  - Benoit Favre
+  - Antoine Flahault
+  - Natalie Francioli
+  - "Laurent G\xE9taz"
+  - Alice Gilson
+  - Acem Gonul
+  - "Julie Gu\xE9rin"
+  - Lina Hassar
+  - "Aur\xE9lia Hepner"
+  - Francesca Hovagemyan
+  - Samia Hurst
+  - Olivia Keiser
+  - Melis Kir
+  - "Ga\xEBlle Lamour"
+  - Pierre Lescuyer
+  - Fanny Lombard
+  - "Am\xE9lie Mach"
+  - Yasmina Malim
+  - Eva Marchetti
+  - Kailing Marcus
+  - Soraya Maret
+  - Chantal Martinez
+  - Kourosh Massiha
+  - Virginie Mathey-Doret
+  - Loan Mattera
+  - Philippe Matute
+  - Jean-Michel Maugey
+  - Benjamin Meyer
+  - Tom Membrez
+  - Natacha Michel
+  - Aleksandra Mitrovic
+  - Emmanuelle Marie Mohbat
+  - Mayssam Nehme
+  - "Natacha No\xEBl"
+  - Hugo-Ken Oulevey
+  - Febronio Pardo
+  - Francesco Pennacchio
+  - Dusan Petrovic
+  - Attilio Picazio
+  - Giovanni Piumatti
+  - Didier Pittet
+  - Jane Portier
+  - "G\xE9raldine Poulain"
+  - Klara Posfay-Barbe
+  - "Jean-Fran\xE7ois Pradeau"
+  - Caroline Pugin
+  - Rakotomiaramanana Barinjaka Rakotomiaramanana
+  - Aude Richard
+  - Christiane Rocchia Fine
+  - Irine Sakvarelidze
+  - Lilas Salzmann-Bellard
+  - Magdalena Schellongova
+  - Stephanie Schrempft
+  - "M\xE9lanie Seixas Miranda"
+  - Milena Stimec
+  - Michel Tacchino
+  - Sophie Theurillat
+  - "M\xE9lissa Tomasini"
+  - Kor-Gael Toruslu
+  - Nawel Tounsi
+  - Didier Trono
+  - Natacha Vincent
+  - Guillemette Violot
+  - Nicolas Vuilleumier
+  - "Zo\xE9 Waldmann"
+  - Sylvie Welker
+  - Manon Will
+  - Ania Wisniak
+  - Sabine Yerly
+  - Maria-Eugenia Zaballa
+  - Alenka Zeballos Valle
+  publisher: The Lancet Infectious Diseases
+  date: '2021-04-01'
+  link: https://doi.org/gg4z72
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1017/ice.2021.117
+  title: 'Severe acute respiratory coronavirus virus 2 (SARS-CoV-2) seroconversion
+    and occupational exposure of employees at a Swiss university hospital: A large
+    longitudinal cohort study'
+  authors:
+  - Romain Martischang
+  - Anne Iten
+  - Isabelle Arm
+  - Mohamed Abbas
+  - Benjamin Meyer
+  - Sabine Yerly
+  - Isabella Eckerle
+  - Jacques Pralong
+  - Julien Sauser
+  - Jean-Claude Suard
+  - Laurent Kaiser
+  - Didier Pittet
+  - Stephan Harbarth
+  publisher: Infection Control &amp; Hospital Epidemiology
+  date: '2021-03-19'
+  link: https://doi.org/gncmpv
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.3390/jcm10081605
+  title: Head-to-Head Evaluation of Five Automated SARS-CoV-2 Serology Immunoassays
+    in Various Prevalence Settings
+  authors:
+  - Diego O. Andrey
+  - Sabine Yerly
+  - Benjamin Meyer
+  - Isabelle Arm-Vernez
+  - Pascale Roux-Lombard
+  - Giuseppe Togni
+  - Idris Guessous
+  - "Herv\xE9 Spechbach"
+  - Silvia Stringhini
+  - Thomas Agoritsas
+  - "J\xE9r\xF4me Stirnemann"
+  - Jean-Luc Reny
+  - Claire-Anne Siegrist
+  - Isabella Eckerle
+  - Laurent Kaiser
+  - Nicolas Vuilleumier
+  publisher: Journal of Clinical Medicine
+  date: '2021-04-10'
+  link: https://doi.org/hczp9k
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1111/eci.13661
+  title: "SARS\u2010CoV\u20102 infection as a trigger of humoral response against\
+    \ apolipoprotein A\u20101"
+  authors:
+  - Sabrina Pagano
+  - Sabine Yerly
+  - Benjamin Meyer
+  - Catherine Juillard
+  - "No\xE9mie Suh"
+  - Christophe Le Terrier
+  - "Jean\u2010Pierre Daguer"
+  - "Lluc Farrera\u2010Soler"
+  - Sofia Barluenga
+  - Giovanni Piumatti
+  - Oliver Hartley
+  - Barbara Lemaitre
+  - Christiane S. Eberhardt
+  - "Claire\u2010Anne Siegrist"
+  - Isabella Eckerle
+  - Silvia Stringhini
+  - Idris Guessous
+  - Laurent Kaiser
+  - Jerome Pugin
+  - Nicolas Winssinger
+  - Nicolas Vuilleumier
+  publisher: European Journal of Clinical Investigation
+  date: '2021-08-04'
+  link: https://doi.org/hczp9m
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1128/mSphere.00827-20
+  title: 'Daily Viral Kinetics and Innate and Adaptive Immune Response Assessment
+    in COVID-19: a Case Series'
+  authors:
+  - Pauline Vetter
+  - Christiane S. Eberhardt
+  - Benjamin Meyer
+  - Paola Andrea Martinez Murillo
+  - Giulia Torriani
+  - Fiona Pigny
+  - Sylvain Lemeille
+  - Samuel Cordey
+  - Florian Laubscher
+  - Diem-Lan Vu
+  - Adrien Calame
+  - Manuel Schibler
+  - Frederique Jacquerioz
+  - "G\xE9raldine Blanchard-Rohner"
+  - Claire-Anne Siegrist
+  - Laurent Kaiser
+  - Arnaud M. Didierlaurent
+  - Isabella Eckerle
+  publisher: mSphere
+  date: '2020-12-23'
+  link: https://doi.org/gk7f46
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1136/bmjopen-2020-040110
+  title: 'Efficacy of pragmatic same-day ring prophylaxis for adult individuals exposed
+    to SARS-CoV-2 in Switzerland (COPEP): protocol of an open-label cluster randomised
+    trial'
+  authors:
+  - Mikaela Smit
+  - Annalisa Marinosci
+  - Giovanni Jacopo Nicoletti
+  - Thomas Perneger
+  - Silvio Ragozzino
+  - Diego O Andrey
+  - Marcel Stoeckle
+  - Frederique Jacquerioz
+  - Dan Lebowitz
+  - Thomas Agoritsas
+  - Benjamin Meyer
+  - Herve Spechbach
+  - Julien Salamun
+  - Moritz Back
+  - Carla Schaubhut
+  - Simon Fuchs
+  - Laurent Decosterd
+  - Manuel Battegay
+  - Idris Guessous
+  - "Fran\xE7ois Chappuis"
+  - Laurent Kaiser
+  - Niklaus D Labhardt
+  - Alexandra Calmy
+  publisher: BMJ Open
+  date: '2020-11-01'
+  link: https://doi.org/grs4qw
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.cmi.2020.06.024
+  title: Validation of a commercially available SARS-CoV-2 serological immunoassay
+  authors:
+  - B. Meyer
+  - G. Torriani
+  - S. Yerly
+  - L. Mazza
+  - A. Calame
+  - I. Arm-Vernez
+  - G. Zimmer
+  - T. Agoritsas
+  - J. Stirnemann
+  - H. Spechbach
+  - I. Guessous
+  - S. Stringhini
+  - J. Pugin
+  - P. Roux-Lombard
+  - L. Fontao
+  - C.-A. Siegrist
+  - I. Eckerle
+  - N. Vuilleumier
+  - L. Kaiser
+  publisher: Clinical Microbiology and Infection
+  date: '2020-10-01'
+  link: https://doi.org/ghc7kk
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/S0140-6736(20)31482-3
+  title: SARS-CoV-2 seroprevalence in COVID-19 hotspots
+  authors:
+  - Isabella Eckerle
+  - Benjamin Meyer
+  publisher: The Lancet
+  date: '2020-08-01'
+  link: https://doi.org/gg332s
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/S0140-6736(20)31304-0
+  title: 'Seroprevalence of anti-SARS-CoV-2 IgG antibodies in Geneva, Switzerland
+    (SEROCoV-POP): a population-based study'
+  authors:
+  - Silvia Stringhini
+  - Ania Wisniak
+  - Giovanni Piumatti
+  - Andrew S Azman
+  - Stephen A Lauer
+  - "H\xE9l\xE8ne Baysson"
+  - David De Ridder
+  - Dusan Petrovic
+  - Stephanie Schrempft
+  - Kailing Marcus
+  - Sabine Yerly
+  - Isabelle Arm Vernez
+  - Olivia Keiser
+  - Samia Hurst
+  - Klara M Posfay-Barbe
+  - Didier Trono
+  - Didier Pittet
+  - "Laurent G\xE9taz"
+  - "Fran\xE7ois Chappuis"
+  - Isabella Eckerle
+  - Nicolas Vuilleumier
+  - Benjamin Meyer
+  - Antoine Flahault
+  - Laurent Kaiser
+  - Idris Guessous
+  publisher: The Lancet
+  date: '2020-08-01'
+  link: https://doi.org/dzh5
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.3390/jcm9082369
+  title: Head-to-Head Accuracy Comparison of Three Commercial COVID-19 IgM/IgG Serology
+    Rapid Tests
+  authors:
+  - Diego O. Andrey
+  - Patrick Cohen
+  - Benjamin Meyer
+  - Giulia Torriani
+  - Sabine Yerly
+  - Lena Mazza
+  - Adrien Calame
+  - Isabelle Arm-Vernez
+  - Idris Guessous
+  - Silvia Stringhini
+  - Pascale Roux-Lombard
+  - Lionel Fontao
+  - Thomas Agoritsas
+  - "Jer\xF4me Stirnemann"
+  - Jean-Luc Reny
+  - Claire-Anne Siegrist
+  - Isabella Eckerle
+  - Laurent Kaiser
+  - Nicolas Vuilleumier
+  publisher: Journal of Clinical Medicine
+  date: '2020-07-24'
+  link: https://doi.org/gg56td
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1080/22221751.2020.1835448
+  title: "Validation and clinical evaluation of a SARS-CoV-2\u2005surrogate virus\
+    \ neutralisation test (sVNT)"
+  authors:
+  - Benjamin Meyer
+  - Johan Reimerink
+  - Giulia Torriani
+  - Fion Brouwer
+  - Gert-Jan Godeke
+  - Sabine Yerly
+  - Marieke Hoogerwerf
+  - Nicolas Vuilleumier
+  - Laurent Kaiser
+  - Isabella Eckerle
+  - Chantal Reusken
+  publisher: Emerging Microbes &amp; Infections
+  date: '2020-01-01'
+  link: https://doi.org/ghmtrr
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1111/eci.13357
+  title: "Diagnostic accuracy of Augurix COVID\u201019 IgG serology rapid test"
+  authors:
+  - Diego O. Andrey
+  - Patrick Cohen
+  - Benjamin Meyer
+  - Giulia Torriani
+  - Sabine Yerly
+  - Lena Mazza
+  - Adrien Calame
+  - "Isabelle Arm\u2010Vernez"
+  - Idris Guessous
+  - Silvia Stringhini
+  - "Pascale Roux\u2010Lombard"
+  - Lionel Fontao
+  - Thomas Agoritsas
+  - "Jer\xF4me Stirnemann"
+  - "Jean\u2010Luc Reny"
+  - "Claire\u2010Anne Siegrist"
+  - Isabella Eckerle
+  - Laurent Kaiser
+  - Nicolas Vuilleumier
+  publisher: European Journal of Clinical Investigation
+  date: '2020-08-11'
+  link: https://doi.org/gg5tv3
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.3390/v11010043
+  title: Development of a Whole-Virus ELISA for Serological Evaluation of Domestic
+    Livestock as Possible Hosts of Human Coronavirus NL63
+  authors:
+  - Philip El-Duah
+  - Benjamin Meyer
+  - Augustina Sylverken
+  - Michael Owusu
+  - Lina Theresa Gottula
+  - Richmond Yeboah
+  - Jones Lamptey
+  - Yaw Oppong Frimpong
+  - Vitus Burimuah
+  - Raphael Folitse
+  - Olivia Agbenyega
+  - Samuel Oppong
+  - Yaw Adu-Sarkodie
+  - Christian Drosten
+  publisher: Viruses
+  date: '2019-01-09'
+  link: https://doi.org/gk7j4h
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1099/jgv.0.000919
+  title: Transgene expression in the genome of Middle East respiratory syndrome coronavirus
+    based on a novel reverse genetics system utilizing Red-mediated recombination
+    cloning
+  authors:
+  - Doreen Muth
+  - Benjamin Meyer
+  - Daniela Niemeyer
+  - Simon Schroeder
+  - Nikolaus Osterrieder
+  - "Marcel Alexander M\xFCller"
+  - Christian Drosten
+  publisher: Journal of General Virology
+  date: '2017-10-01'
+  link: https://doi.org/gcqwbz
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.4269/ajtmh.16-0880
+  title: 'No Serologic Evidence of Middle East Respiratory Syndrome Coronavirus Infection
+    Among Camel Farmers Exposed to Highly Seropositive Camel Herds: A Household Linked
+    Study, Kenya, 2013'
+  authors:
+  - Peninah Munyua
+  - Victor Max Corman
+  - Austine Bitek
+  - Eric Osoro
+  - Benjamin Meyer
+  - "Marcel A. M\xFCller"
+  - Erik Lattwein
+  - S. M. Thumbi
+  - Rees Murithi
+  - Marc-Alain Widdowson
+  - Christian Drosten
+  - M. Kariuki Njenga
+  publisher: The American Society of Tropical Medicine and Hygiene
+  date: '2017-06-07'
+  link: https://doi.org/gbm77g
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.3201/eid2212.160382
+  title: Time Course of MERS-CoV Infection and Immunity in Dromedary Camels
+  authors:
+  - Benjamin Meyer
+  - Judit Juhasz
+  - Rajib Barua
+  - Aungshuman Das Gupta
+  - Fatima Hakimuddin
+  - Victor M. Corman
+  - "Marcel A. M\xFCller"
+  - Ulrich Wernery
+  - Christian Drosten
+  - Peter Nagy
+  publisher: Emerging Infectious Diseases
+  date: '2016-12-01'
+  link: https://doi.org/gk6s9q
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1073/pnas.1604472113
+  title: Link of a ubiquitous human coronavirus to dromedary camels
+  authors:
+  - Victor M. Corman
+  - Isabella Eckerle
+  - Ziad A. Memish
+  - Anne M. Liljander
+  - Ronald Dijkman
+  - Hulda Jonsdottir
+  - Kisi J. Z. Juma Ngeiywa
+  - Esther Kamau
+  - Mario Younan
+  - Malakita Al Masri
+  - Abdullah Assiri
+  - Ilona Gluecks
+  - Bakri E. Musa
+  - Benjamin Meyer
+  - "Marcel A. M\xFCller"
+  - Mosaad Hilali
+  - Set Bornstein
+  - Ulrich Wernery
+  - Volker Thiel
+  - Joerg Jores
+  - Jan Felix Drexler
+  - Christian Drosten
+  publisher: Proceedings of the National Academy of Sciences
+  date: '2016-08-15'
+  link: https://doi.org/f83zqv
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1073/pnas.1603435113
+  title: "p53 down-regulates SARS coronavirus replication and is targeted by the SARS-unique\
+    \ domain and PL\n                    <sup>pro</sup>\n                    via E3\
+    \ ubiquitin ligase RCHY1"
+  authors:
+  - Yue Ma-Lauer
+  - Javier Carbajo-Lozoya
+  - Marco Y. Hein
+  - "Marcel A. M\xFCller"
+  - Wen Deng
+  - Jian Lei
+  - Benjamin Meyer
+  - Yuri Kusov
+  - Brigitte von Brunn
+  - Dev Raj Bairad
+  - "Sabine H\xFCnten"
+  - Christian Drosten
+  - Heiko Hermeking
+  - Heinrich Leonhardt
+  - Matthias Mann
+  - Rolf Hilgenfeld
+  - Albrecht von Brunn
+  publisher: Proceedings of the National Academy of Sciences
+  date: '2016-08-12'
+  link: https://doi.org/f8372s
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.3201/eid2206.160064
+  title: "MERS-CoV Antibodies in Humans, Africa, 2013\u20132014"
+  authors:
+  - Anne Liljander
+  - Benjamin Meyer
+  - Joerg Jores
+  - "Marcel A. M\xFCller"
+  - Erik Lattwein
+  - Ian Njeru
+  - Bernard Bett
+  - Christian Drosten
+  - Victor Max Corman
+  publisher: Emerging Infectious Diseases
+  date: '2016-06-01'
+  link: https://doi.org/gk7cs5
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1093/cid/civ951
+  title: Viral Shedding and Antibody Response in 37 Patients With Middle East Respiratory
+    Syndrome Coronavirus Infection
+  authors:
+  - Victor M. Corman
+  - Ali M. Albarrak
+  - Ali Senosi Omrani
+  - Mohammed M. Albarrak
+  - Mohamed Elamin Farah
+  - Malak Almasri
+  - Doreen Muth
+  - Andrea Sieberg
+  - Benjamin Meyer
+  - Abdullah M. Assiri
+  - Tabea Binger
+  - Katja Steinhagen
+  - Erik Lattwein
+  - Jaffar Al-Tawfiq
+  - "Marcel A. M\xFCller"
+  - Christian Drosten
+  - Ziad A. Memish
+  publisher: Clinical Infectious Diseases
+  date: '2015-11-12'
+  link: https://doi.org/f9fxh7
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.3201/eid2112.141840
+  title: "No Evidence of Goul\xE9ako and Herbert Virus Infections in Pigs, C\xF4te\
+    \ d\u2019Ivoire and Ghana"
+  authors:
+  - Sandra Junglen
+  - Marco Marklewitz
+  - Florian Zirkel
+  - Robert Wollny
+  - Benjamin Meyer
+  - Hanna Heidemann
+  - Sonja Metzger
+  - Augustina Annan
+  - Dickson Dei
+  - Fabian H. Leendertz
+  - Samuel Oppong
+  - Christian Drosten
+  publisher: Emerging Infectious Diseases
+  date: '2015-12-01'
+  link: https://doi.org/hczp9n
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1128/JCM.01368-15
+  title: Infectious Middle East Respiratory Syndrome Coronavirus Excretion and Serotype
+    Variability Based on Live Virus Isolates from Patients in Saudi Arabia
+  authors:
+  - Doreen Muth
+  - Victor M. Corman
+  - Benjamin Meyer
+  - Abdullah Assiri
+  - Malak Al-Masri
+  - Mohamed Farah
+  - Katja Steinhagen
+  - Erik Lattwein
+  - Jaffar A. Al-Tawfiq
+  - Ali Albarrak
+  - "Marcel A. M\xFCller"
+  - Christian Drosten
+  - Ziad A. Memish
+  publisher: Journal of Clinical Microbiology
+  date: '2015-09-01'
+  link: https://doi.org/f7zvbs
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1038/nature14594
+  title: "Temporal and spatial analysis of the 2014\u20132015 Ebola virus outbreak\
+    \ in West Africa"
+  authors:
+  - Miles W. Carroll
+  - David A. Matthews
+  - Julian A. Hiscox
+  - Michael J. Elmore
+  - Georgios Pollakis
+  - Andrew Rambaut
+  - Roger Hewson
+  - "Isabel Garc\xEDa-Dorival"
+  - Joseph Akoi Bore
+  - Raymond Koundouno
+  - "Sa\xEFd Abdellati"
+  - Babak Afrough
+  - John Aiyepada
+  - Patience Akhilomen
+  - Danny Asogun
+  - Barry Atkinson
+  - Marlis Badusche
+  - Amadou Bah
+  - Simon Bate
+  - Jan Baumann
+  - Dirk Becker
+  - Beate Becker-Ziaja
+  - Anne Bocquin
+  - Benny Borremans
+  - Andrew Bosworth
+  - Jan Peter Boettcher
+  - Angela Cannas
+  - Fabrizio Carletti
+  - Concetta Castilletti
+  - Simon Clark
+  - Francesca Colavita
+  - Sandra Diederich
+  - Adomeh Donatus
+  - Sophie Duraffour
+  - Deborah Ehichioya
+  - Heinz Ellerbrok
+  - Maria Dolores Fernandez-Garcia
+  - Alexandra Fizet
+  - Erna Fleischmann
+  - Sophie Gryseels
+  - Antje Hermelink
+  - Julia Hinzmann
+  - Ute Hopf-Guevara
+  - Yemisi Ighodalo
+  - Lisa Jameson
+  - Anne Kelterbaum
+  - Zoltan Kis
+  - Stefan Kloth
+  - Claudia Kohl
+  - "Mi\u0161a Korva"
+  - Annette Kraus
+  - Eeva Kuisma
+  - Andreas Kurth
+  - Britta Liedigk
+  - Christopher H. Logue
+  - "Anja L\xFCdtke"
+  - Piet Maes
+  - James McCowen
+  - "St\xE9phane M\xE9ly"
+  - Marc Mertens
+  - Silvia Meschi
+  - Benjamin Meyer
+  - Janine Michel
+  - Peter Molkenthin
+  - "C\xE9sar Mu\xF1oz-Fontela"
+  - Doreen Muth
+  - Edmund N. C. Newman
+  - Didier Ngabo
+  - Lisa Oestereich
+  - Jennifer Okosun
+  - Thomas Olokor
+  - Racheal Omiunu
+  - Emmanuel Omomoh
+  - Elisa Pallasch
+  - "Bernadett P\xE1lyi"
+  - Jasmine Portmann
+  - Thomas Pottage
+  - Catherine Pratt
+  - Simone Priesnitz
+  - Serena Quartu
+  - Julie Rappe
+  - Johanna Repits
+  - Martin Richter
+  - Martin Rudolf
+  - Andreas Sachse
+  - Kristina Maria Schmidt
+  - Gordian Schudt
+  - Thomas Strecker
+  - Ruth Thom
+  - Stephen Thomas
+  - Ekaete Tobin
+  - Howard Tolley
+  - Jochen Trautner
+  - Tine Vermoesen
+  - "In\xEAs Vitoriano"
+  - Matthias Wagner
+  - Svenja Wolff
+  - Constanze Yue
+  - Maria Rosaria Capobianchi
+  - Birte Kretschmer
+  - Yper Hall
+  - John G. Kenny
+  - Natasha Y. Rickett
+  - Gytis Dudas
+  - Cordelia E. M. Coltart
+  - Romy Kerber
+  - Damien Steer
+  - Callum Wright
+  - Francis Senyah
+  - Sakoba Keita
+  - Patrick Drury
+  - Boubacar Diallo
+  - Hilde de Clerck
+  - Michel Van Herp
+  - Armand Sprecher
+  - Alexis Traore
+  - Mandiou Diakite
+  - Mandy Kader Konde
+  - Lamine Koivogui
+  - "N\u2019Faly Magassouba"
+  - "Tatjana Av\u0161i\u010D-\u017Dupanc"
+  - Andreas Nitsche
+  - Marc Strasser
+  - Giuseppe Ippolito
+  - Stephan Becker
+  - Kilian Stoecker
+  - Martin Gabriel
+  - "Herv\xE9 Raoul"
+  - Antonino Di Caro
+  - "Roman W\xF6lfel"
+  - Pierre Formenty
+  - "Stephan G\xFCnther"
+  publisher: Nature
+  date: '2015-06-17'
+  link: https://doi.org/ggjx2p
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/S1473-3099(15)70090-3
+  title: 'Presence of Middle East respiratory syndrome coronavirus antibodies in Saudi
+    Arabia: a nationwide, cross-sectional, serological study'
+  authors:
+  - "Marcel A M\xFCller"
+  - Benjamin Meyer
+  - Victor M Corman
+  - Malak Al-Masri
+  - Abdulhafeez Turkestani
+  - Daniel Ritz
+  - Andrea Sieberg
+  - Souhaib Aldabbagh
+  - Berend-J Bosch
+  - Erik Lattwein
+  - Raafat F Alhakeem
+  - Abdullah M Assiri
+  - Ali M Albarrak
+  - Ali M Al-Shangiti
+  - Jaffar A Al-Tawfiq
+  - Paul Wikramaratna
+  - Abdullah A Alrabeeah
+  - Christian Drosten
+  - Ziad A Memish
+  publisher: The Lancet Infectious Diseases
+  date: '2015-05-01'
+  link: https://doi.org/f27h4p
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.3201/eid2101.141342
+  title: Serologic Assessment of Possibility for MERS-CoV Infection in Equids
+  authors:
+  - Benjamin Meyer
+  - "Ignacio Garc\xEDa-Bocanegra"
+  - Ulrich Wernery
+  - Renate Wernery
+  - Andrea Sieberg
+  - "Marcel A. M\xFCller"
+  - Jan Felix Drexler
+  - Christian Drosten
+  - Isabella Eckerle
+  publisher: Emerging Infectious Diseases
+  date: '2015-01-01'
+  link: https://doi.org/gk7hd5
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.3201/eid2012.141026
+  title: "MERS Coronavirus Neutralizing Antibodies in Camels, Eastern Africa, 1983\u2013\
+    1997"
+  authors:
+  - "Marcel A. M\xFCller"
+  - Victor Max Corman
+  - Joerg Jores
+  - Benjamin Meyer
+  - Mario Younan
+  - Anne Liljander
+  - Berend-Jan Bosch
+  - Erik Lattwein
+  - Mosaad Hilali
+  - Bakri E. Musa
+  - Set Bornstein
+  - Christian Drosten
+  publisher: Emerging Infectious Diseases
+  date: '2014-12-01'
+  link: https://doi.org/ggq96z
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.virusres.2014.03.018
+  title: 'Serological assays for emerging coronaviruses: Challenges and pitfalls'
+  authors:
+  - Benjamin Meyer
+  - Christian Drosten
+  - "Marcel A. M\xFCller"
+  publisher: Virus Research
+  date: '2014-12-01'
+  link: https://doi.org/f6wm76
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.3201/eid2008.140596
+  title: "Antibodies against MERS Coronavirus in Dromedary Camels, Kenya, 1992\u2013\
+    2013"
+  authors:
+  - Victor M. Corman
+  - Joerg Jores
+  - Benjamin Meyer
+  - Mario Younan
+  - Anne Liljander
+  - Mohammed Y. Said
+  - Ilona Gluecks
+  - Erik Lattwein
+  - Berend-Jan Bosch
+  - Jan Felix Drexler
+  - Set Bornstein
+  - Christian Drosten
+  - "Marcel A. M\xFCller"
+  publisher: Emerging Infectious Diseases
+  date: '2014-08-01'
+  link: https://doi.org/ggq97k
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1056/NEJMoa1405858
+  title: Transmission of MERS-Coronavirus in Household Contacts
+  authors:
+  - Christian Drosten
+  - Benjamin Meyer
+  - "Marcel A. M\xFCller"
+  - Victor M. Corman
+  - Malak Al-Masri
+  - Raheela Hossain
+  - Hosam Madani
+  - Andrea Sieberg
+  - Berend Jan Bosch
+  - Erik Lattwein
+  - Raafat F. Alhakeem
+  - Abdullah M. Assiri
+  - Waleed Hajomar
+  - Ali M. Albarrak
+  - Jaffar A. Al-Tawfiq
+  - Alimuddin I. Zumla
+  - Ziad A. Memish
+  publisher: New England Journal of Medicine
+  date: '2014-08-28'
+  link: https://doi.org/f6dsxj
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.3201/eid2006.140402
+  title: Human Infection with MERS Coronavirus after Exposure to Infected Camels,
+    Saudi Arabia, 2013
+  authors:
+  - Ziad A. Memish
+  - Matthew Cotten
+  - Benjamin Meyer
+  - Simon J. Watson
+  - Abdullah J. Alsahafi
+  - Abdullah A. Al Rabeeah
+  - Victor Max Corman
+  - Andrea Sieberg
+  - Hatem Q. Makhdoom
+  - Abdullah Assiri
+  - Malaki Al Masri
+  - Souhaib Aldabbagh
+  - Berend-Jan Bosch
+  - Martin Beer
+  - "Marcel A. M\xFCller"
+  - Paul Kellam
+  - Christian Drosten
+  publisher: Emerging Infectious Diseases
+  date: '2014-06-01'
+  link: https://doi.org/ggq98r
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.3201/eid2004.131746
+  title: Antibodies against MERS Coronavirus in Dromedary Camels, United Arab Emirates,
+    2003 and 2013
+  authors:
+  - Benjamin Meyer
+  - "Marcel A. M\xFCller"
+  - Victor M. Corman
+  - Chantal B.E.M. Reusken
+  - Daniel Ritz
+  - Gert-Jan Godeke
+  - Erik Lattwein
+  - Stephan Kallies
+  - Artem Siemens
+  - Janko van Beek
+  - Jan F. Drexler
+  - Doreen Muth
+  - Berend-Jan Bosch
+  - Ulrich Wernery
+  - Marion P.G. Koopmans
+  - Renate Wernery
+  - Christian Drosten
+  publisher: Emerging Infectious Diseases
+  date: '2014-04-01'
+  link: https://doi.org/ggq98m
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1093/infdis/jit589
+  title: Investigation of Anti-Middle East Respiratory Syndrome Antibodies in Blood
+    Donors and Slaughterhouse Workers in Jeddah and Makkah, Saudi Arabia, Fall 2012
+  authors:
+  - A. S. Aburizaiza
+  - F. M. Mattes
+  - E. I. Azhar
+  - A. M. Hassan
+  - Z. A. Memish
+  - D. Muth
+  - B. Meyer
+  - E. Lattwein
+  - M. A. Muller
+  - C. Drosten
+  publisher: Journal of Infectious Diseases
+  date: '2013-11-11'
+  link: https://doi.org/f5mt92
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.2807/1560-7917.ES2013.18.50.20662
+  title: Middle East Respiratory Syndrome coronavirus (MERS-CoV) serology in major
+    livestock species in an affected region in Jordan, June to September 2013
+  authors:
+  - C B Reusken
+  - M Ababneh
+  - V S Raj
+  - B Meyer
+  - A Eljarah
+  - S Abutarbush
+  - G J Godeke
+  - T M Bestebroer
+  - I Zutt
+  - "M A M\xFCller"
+  - B J Bosch
+  - P J Rottier
+  - A D Osterhaus
+  - C Drosten
+  - B L Haagmans
+  - M P Koopmans
+  publisher: Eurosurveillance
+  date: '2013-12-12'
+  link: https://doi.org/ggzf5v
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/S1473-3099(13)70164-6
+  title: 'Middle East respiratory syndrome coronavirus neutralising serum antibodies
+    in dromedary camels: a comparative serological study'
+  authors:
+  - Chantal BEM Reusken
+  - Bart L Haagmans
+  - "Marcel A M\xFCller"
+  - Carlos Gutierrez
+  - Gert-Jan Godeke
+  - Benjamin Meyer
+  - Doreen Muth
+  - V Stalin Raj
+  - Laura Smits-De Vries
+  - Victor M Corman
+  - Jan-Felix Drexler
+  - Saskia L Smits
+  - Yasmin E El Tahir
+  - Rita De Sousa
+  - Janko van Beek
+  - Norbert Nowotny
+  - Kees van Maanen
+  - Ezequiel Hidalgo-Hermoso
+  - Berend-Jan Bosch
+  - Peter Rottier
+  - Albert Osterhaus
+  - "Christian Gort\xE1zar-Schmidt"
+  - Christian Drosten
+  - Marion PG Koopmans
+  publisher: The Lancet Infectious Diseases
+  date: '2013-10-01'
+  link: https://doi.org/nfb
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1128/JVI.00128-13
+  title: The Spike Protein of the Emerging Betacoronavirus EMC Uses a Novel Coronavirus
+    Receptor for Entry, Can Be Activated by TMPRSS2, and Is Targeted by Neutralizing
+    Antibodies
+  authors:
+  - Stefanie Gierer
+  - Stephanie Bertram
+  - Franziska Kaup
+  - Florian Wrensch
+  - Adeline Heurich
+  - "Annika Kr\xE4mer-K\xFChl"
+  - Kathrin Welsch
+  - Michael Winkler
+  - Benjamin Meyer
+  - Christian Drosten
+  - Ulf Dittmer
+  - Thomas von Hahn
+  - Graham Simmons
+  - Heike Hofmann
+  - "Stefan P\xF6hlmann"
+  publisher: Journal of Virology
+  date: '2013-05-15'
+  link: https://doi.org/f4t474
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.2807/1560-7917.ES2013.18.14.20441
+  title: Specific serology for emerging human coronaviruses by protein microarray
+  authors:
+  - C Reusken
+  - H Mou
+  - G J Godeke
+  - L van der Hoek
+  - B Meyer
+  - "M A M\xFCller"
+  - B Haagmans
+  - R de Sousa
+  - N Schuurman
+  - U Dittmer
+  - P Rottier
+  - A Osterhaus
+  - C Drosten
+  - B J Bosch
+  - M Koopmans
+  publisher: Eurosurveillance
+  date: '2013-04-04'
+  link: https://doi.org/hczp9p
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.3201/eid1903.121503
+  title: "Human Betacoronavirus 2c EMC/2012\u2013related Viruses in Bats, Ghana and\
+    \ Europe"
+  authors:
+  - Augustina Annan
+  - Heather J. Baldwin
+  - Victor Max Corman
+  - Stefan M. Klose
+  - Michael Owusu
+  - Evans Ewald Nkrumah
+  - Ebenezer Kofi Badu
+  - Priscilla Anti
+  - Olivia Agbenyega
+  - Benjamin Meyer
+  - Samuel Oppong
+  - Yaw Adu Sarkodie
+  - Elisabeth K.V. Kalko
+  - Peter H.C. Lina
+  - Elena V. Godlevska
+  - Chantal Reusken
+  - Antje Seebens
+  - Florian Gloza-Rausch
+  - Peter Vallo
+  - Marco Tschapka
+  - Christian Drosten
+  - Jan Felix Drexler
+  publisher: Emerging Infectious Diseases
+  date: '2013-03-01'
+  link: https://doi.org/ghnbzt
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.2807/ese.18.08.20406-en
+  title: Contact investigation of a case of human novel coronavirus infection treated
+    in a German hospital, October-November 2012
+  authors:
+  - U Buchholz
+  - "M A M\xFCller"
+  - A Nitsche
+  - A Sanewski
+  - N Wevering
+  - T Bauer-Balci
+  - F Bonin
+  - C Drosten
+  - B Schweiger
+  - T Wolff
+  - D Muth
+  - B Meyer
+  - S Buda
+  - G Krause
+  - L Schaade
+  - W Haas
+  publisher: Eurosurveillance
+  date: '2013-02-21'
+  link: https://doi.org/hczp9q
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.2807/ese.17.49.20334-en
+  title: Assays for laboratory confirmation of novel human coronavirus (hCoV-EMC)
+    infections
+  authors:
+  - V M Corman
+  - "M A M\xFCller"
+  - U Costabel
+  - J Timm
+  - T Binger
+  - B Meyer
+  - P Kreher
+  - E Lattwein
+  - M Eschbach-Bludau
+  - A Nitsche
+  - T Bleicker
+  - O Landt
+  - B Schweiger
+  - J F Drexler
+  - A D Osterhaus
+  - B L Haagmans
+  - U Dittmer
+  - F Bonin
+  - T Wolff
+  - C Drosten
+  publisher: Eurosurveillance
+  date: '2012-12-06'
+  link: https://doi.org/hczp9r
+  orcid: 0000-0003-0601-3550
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1128/mBio.00515-12
+  title: Human Coronavirus EMC Does Not Require the SARS-Coronavirus Receptor and
+    Maintains Broad Replicative Capability in Mammalian Cell Lines
+  authors:
+  - "Marcel A. M\xFCller"
+  - V. Stalin Raj
+  - Doreen Muth
+  - Benjamin Meyer
+  - Stephan Kallies
+  - Saskia L. Smits
+  - Robert Wollny
+  - Theo M. Bestebroer
+  - Sabine Specht
+  - Tasnim Suliman
+  - Katrin Zimmermann
+  - Tabea Binger
+  - Isabella Eckerle
+  - Marco Tschapka
+  - Ali M. Zaki
+  - Albert D. M. E. Osterhaus
+  - Ron A. M. Fouchier
+  - Bart L. Haagmans
+  - Christian Drosten
+  publisher: mBio
+  date: '2012-12-31'
+  link: https://doi.org/gk6t63
+  orcid: 0000-0003-0601-3550
   plugin: orcid.py
   file: orcid.yaml
 - id: doi:10.1371/journal.pcbi.1007128
@@ -228,9 +2028,6 @@
   publisher: PLOS Computational Biology
   date: '2020-12-04'
   link: https://doi.org/c7np
-  orcid: 0000-0002-4655-3773
-  plugin: sources.py
-  file: sources.yaml
   type: paper
   description: Lorem ipsum _dolor_ **sit amet**, consectetur adipiscing elit, sed
     do eiusmod tempor incididunt ut labore et dolore magna aliqua.
@@ -247,21 +2044,8 @@
   - open science
   - collaboration
   repo: greenelab/meta-review
-- id: doi:10.1101/573782
-  title: Sequential compression of gene expression across dimensionalities and methods
-    reveals no single best method or dimensionality
-  authors:
-  - Gregory P. Way
-  - Michael Zietz
-  - Vincent Rubinetti
-  - Daniel S. Himmelstein
-  - Casey S. Greene
-  publisher: openRxiv
-  date: '2019-03-11'
-  link: https://doi.org/gfxjxf
-  orcid: 0000-0002-4655-3773
-  plugin: orcid.py
-  file: orcid.yaml
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1016/j.csbj.2020.05.017
   title: Constructing knowledge graphs and their biomedical applications
   authors:
