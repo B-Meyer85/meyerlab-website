@@ -1,1 +1,1 @@
-Sitemap: https://b-meyer85.github.io/meyerlab-website/sitemap.xml
+Sitemap: https://meyerlab-unige.github.io/meyerlab-website/sitemap.xml
