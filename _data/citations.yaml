@@ -40,7 +40,7 @@
   orcid: 0000-0003-0601-3550
   plugin: sources.py
   file: sources.yaml
-  image: images/natcomm.png
+  image: images/HEV_DBS_thumbnail.svg
 - id: doi:10.1186/s13063-025-09248-0
   title: 'Antiviral treatment in adult patients hospitalized for influenza: study
     protocol for a multi-center, randomized, placebo-controlled trial on the efficacy
@@ -392,7 +392,7 @@
   - Claire-Anne Siegrist
   - Christiane S. Eberhardt
   publisher: Frontiers in Immunology
-  date: '2022-01-01'
+  date: '2022-05-02'
   link: https://doi.org/hczp9c
   orcid: 0000-0003-0601-3550
   plugin: orcid.py
