@@ -14,20 +14,20 @@ nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 {%
   include button.html
   type="email"
-  text="jane@smith.com"
-  link="jane@smith.com"
+  text="benjamin.meyer@unige.ch"
+  link="benjamin.meyer@unige.ch"
 %}
 {%
   include button.html
   type="phone"
-  text="(555) 867-5309"
-  link="+1-555-867-5309"
+  text="+41 22 379 59 81"
+  link="+41-22-379-5981"
 %}
 {%
   include button.html
   type="address"
   tooltip="Our location on Google Maps for easy navigation"
-  link="https://www.google.com/maps"
+  link="[https://www.google.com/maps](https://www.google.com/maps/place/Université+de+Genève+%2F+Centre+Médical+Universitaire/@46.193545,6.1519224,18.88z/data=!4m6!3m5!1s0x478c7acd97a35cc1:0x1017e45635097c72!8m2!3d46.1937484!4d6.1513781!16s%2Fg%2F1tf0pj0n?authuser=0&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D)"
 %}
 
 {% include section.html %}
