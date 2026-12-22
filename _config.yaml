@@ -1,7 +1,8 @@
 # site properties and page defaults
 title: Meyer Lab
 subtitle: 
-description: 
+description: The Meyer lab works on mucosal and systemic immune responses to respiratory viruses.
+logo-text: false
 header: images/background.jpg
 footer: images/background.jpg
 proofer: false
@@ -11,7 +12,7 @@ links:
   email: benjamin.meyer@unige.ch
   orcid: 0000-0003-0601-3550
   google-scholar: 0zcxflEAAAAJ
-  github: B-Meyer85
+  github: Meyerlab-UNIGE
   twitter: B-Meyer85
   youtube: 
 
