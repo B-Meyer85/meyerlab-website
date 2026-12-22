@@ -1,7 +1,7 @@
 # site properties and page defaults
-title: abc
-subtitle: def
-description: ghi
+title: Meyer Lab
+subtitle: 
+description: 
 header: images/background.jpg
 footer: images/background.jpg
 proofer: false
