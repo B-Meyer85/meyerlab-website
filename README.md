@@ -5,6 +5,6 @@
 
   # B-Meyer85's Website
 
-  Visit **[b-meyer85.github.io/meyerlab-website](https://b-meyer85.github.io/meyerlab-website)** 🚀
+  Visit **[meyerlab-unige.github.io/meyerlab-website](https://meyerlab-unige.github.io/meyerlab-website)** 🚀
 
   _Built with [Lab Website Template](https://greene-lab.gitbook.io/lab-website-template-docs)_
